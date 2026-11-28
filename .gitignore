@@ -1,0 +1,56 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Claves, certificados y secretos
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+secrets/
+*.secrets.*
+
+# Credenciales WiFi y configuración local de firmware
+**/secrets.h
+**/wifi_credentials.h
+**/wifi_config.h
+credentials.json
+credentials.yaml
+
+# Dependencias Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos de build (ESP / PlatformIO / Arduino / Web / Python)
+.pio/
+build/
+dist/
+out/
+.next/
+.vite/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
