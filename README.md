@@ -24,7 +24,7 @@ Hydroponic/
 ## Etapas del proyecto
 
 - [x] **Etapa 0:** Repositorio y entorno
-- [ ] **Etapa 1:** Base de datos en Supabase (SQL)
+- [x] **Etapa 1:** Base de datos en Supabase (SQL)
 - [ ] **Etapa 2:** Seguridad y RLS
 - [ ] **Etapa 3:** Firmware base (WiFi, servidor web, relés)
 - [ ] **Etapa 4:** Sensores y envío de lecturas
