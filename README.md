@@ -26,7 +26,7 @@ Hydroponic/
 - [x] **Etapa 0:** Repositorio y entorno
 - [x] **Etapa 1:** Base de datos en Supabase (SQL)
 - [x] **Etapa 2:** Seguridad y RLS
-- [ ] **Etapa 3:** Firmware base (WiFi, servidor web, relés)
+- [ ] **Etapa 3:** Firmware base (WiFi, servidor web, relés) *(en progreso — Etapa 3a en `firmware/`)*
 - [ ] **Etapa 4:** Sensores y envío de lecturas
 - [ ] **Etapa 5:** Horarios, reglas y comandos
 - [ ] **Etapa 6:** Cámara y servidor de captura
